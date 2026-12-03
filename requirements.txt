@@ -1,0 +1,7 @@
+openai
+python-dotenv
+langgraph
+tavily-python
+pypdf
+faiss-cpu
+sentence-transformers
